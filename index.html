@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture: Principles of Primary Health Care</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        /* Custom Scrollbar for Chrome/Safari/Webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1a1a1a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+
+        body {
+            font-family: 'Merriweather', serif;
+            background: linear-gradient(180deg, #1a1a1a 0%, #0f0f0f 100%);
+            color: #e0e0e0;
+            overflow-x: hidden;
+        }
+
+        /* Smooth text reveal animation */
+        .reveal-text {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .reveal-text.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Button Pulse Animation */
+        @keyframes subtle-pulse {
+            0% { box-shadow: 0 0 0 0 rgba(79, 209, 197, 0.4); }
+            70% { box-shadow: 0 0 0 15px rgba(79, 209, 197, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(79, 209, 197, 0); }
+        }
+
+        .vip-btn {
+            animation: subtle-pulse 2s infinite;
+        }
+
+        /* Progress Bar */
+        #progress-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background: transparent;
+            z-index: 100;
+        }
+        #progress-bar {
+            height: 100%;
+            background: #4fd1c5;
+            width: 0%;
+            transition: width 0.1s ease;
+            box-shadow: 0 0 10px #4fd1c5;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-teal-500 selection:text-white pb-20">
+
+    <!-- Scroll Progress Bar -->
+    <div id="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <!-- Main Content Container -->
+    <main class="max-w-3xl mx-auto px-6 pt-12 md:px-10">
+        
+        <!-- Logo Section -->
+        <div class="flex justify-center mb-12 reveal-text">
+            <img src="https://i.imgur.com/eP0BFrd.png" alt="HGAL Academy Logo" class="w-full max-w-[300px] md:max-w-[400px] object-contain drop-shadow-2xl opacity-90 hover:opacity-100 transition-opacity duration-500">
+        </div>
+
+        <!-- Lecture Content -->
+        <div class="space-y-10 text-[22px] md:text-[26px] leading-loose text-gray-200 font-light">
+
+            <!-- Intro -->
+            <div class="reveal-text">
+                <p>
+                    👋 Welcome to this lecture! Right now, we shall dive deep into a very important topic in the medical world: <strong class="text-teal-400 font-bold">The Principles of Primary Health Care (PHC)</strong>.
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    Imagine building a house. For that house to stand strong and protect the people inside, it needs solid pillars, right? 🏠 In the same way, for a health system to effectively take care of everyone—from the youngest child to the oldest grandparent—it needs to be built on specific "pillars" or rules.
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    These rules are what we call the <strong>Principles of Primary Health Care</strong>. Let’s explore them one by one so you can understand exactly how they work. 🧠
+                </p>
+            </div>
+
+            <!-- 1. Equitable Distribution -->
+            <div class="reveal-text">
+                <p>
+                    <span class="text-3xl">⚖️</span> First up, let’s talk about <strong>Equitable Distribution of Health Care Facilities</strong>.
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    This is a fancy way of saying "Fairness." It means that health services must be shared equally by <em>all</em> people. It shouldn't matter if someone is rich or poor, young or old, male or female. 🌍
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    Whether someone lives in a busy city with tall buildings or a quiet rural village with dirt roads, they must have access to health services. Basically, your tribe, education, or how much money you have in your pocket shouldn't determine if you live or die.
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    Think about it this way: The health resources in a community shouldn't just be in the hands of a few lucky people. 🙅‍♂️ Everyone should be able to reach them (accessible) and pay for them (affordable).
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    Now, specifically addressing the issue of equity here in <strong>Nigeria</strong> 🇳🇬, the government tries to solve this in three main ways:
+                </p>
+            </div>
+
+            <div class="reveal-text pl-4 border-l-4 border-teal-500/30">
+                <p class="mb-4">
+                    1️⃣ <strong>Decentralization:</strong> Instead of one big office controlling everything, health services are broken down into Federal, State, and Local Government ward levels. This brings health closer to your doorstep.
+                </p>
+                <p class="mb-4">
+                    2️⃣ <strong>Essential Drug Services:</strong> The government creates a "National Drug Formula." This ensures that important medicines are available at all levels and, crucially, at a low cost so people can buy them. 💊
+                </p>
+                <p>
+                    3️⃣ <strong>National Health Insurance Scheme (NHIS):</strong> This is a system where people contribute money to help cover the health services of those who don’t have money or cannot afford care. It’s like a safety net! 🕸️
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    Okay, let’s now move on to the next major principle...
+                </p>
+            </div>
+
+            <!-- 2. Community Participation -->
+            <div class="reveal-text">
+                <p>
+                    <span class="text-3xl">🤝</span> <strong>Community Participation</strong>.
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    This is often called the <em>hallmark</em> of PHC. In fact, it is considered the most essential and sensitive principle of all. Why? Because you can't help people who aren't involved in helping themselves!
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    Community participation is the process where individuals, families, and whole communities take responsibility for promoting their own health and welfare. 💪 It’s not just the government doing everything; it’s a partnership.
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    The government and local communities come together to plan and implement health care activities. The goal here is <strong>self-reliance</strong>. We want the community to gain social control over their PHC infrastructure.
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    Let me give you a great example of this: <strong>Training Village Health Workers</strong>. 🧑‍⚕️
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    These aren't strangers sent from the city. These are people selected <em>by</em> the local community themselves! They are trained locally to deliver primary health care, and they help plan the care for their neighbors.
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    This works beautifully because the individuals in the community know their own situation better than anyone else. They know their problems, and they are motivated to solve them together. 🧩
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    Now that we understand how the community gets involved, let’s talk about how different industries work together...
+                </p>
+            </div>
+
+            <!-- 3. Intersectorial Collaboration -->
+            <div class="reveal-text">
+                <p>
+                    <span class="text-3xl">🔗</span> <strong>Intersectorial Collaboration</strong>.
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    This is a big phrase, but the concept is simple. It focuses on the idea that the health of a person, a family, or a community isn't <em>just</em> affected by doctors and nurses (the health sector). It's affected by almost everything else! 🏥+🚜+🏫
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    To be truly healthy, the health sector needs to collaborate with other sectors. Think about these sectors:
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    (a) Banking 🏦<br>
+                    (b) Agricultural 🌽<br>
+                    (c) Housing 🏠<br>
+                    (d) Communication 📡<br>
+                    (e) Mass Media 📺<br>
+                    (f) Education 🎓<br>
+                    (g) Environmental Protection 🌳
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    And it doesn't stop there! It includes Water purification 💧, Road and transport 🚌, Food production, Cooperatives, Rural development, and Industries.
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    All these sectors need to work together in what we call a <strong>multisectoral approach</strong>. They have to coordinate their goals and plans to ensure they are contributing to the health of the community.
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    If they don't work together, they might end up conflicting with each other or doing the exact same job twice (duplicating efforts), which is a waste of time and money! 🚫
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    Let’s now dive into the tools we use to treat people...
+                </p>
+            </div>
+
+            <!-- 4. Appropriate Technology -->
+            <div class="reveal-text">
+                <p>
+                    <span class="text-3xl">🛠️</span> <strong>Appropriate Technology</strong>.
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    This doesn't necessarily mean high-tech computers or robots. "Appropriate" technology means methods that are scientifically sound, but also <strong>adaptable to local needs</strong>.
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    It must be <strong>Culturally Acceptable</strong> to the people who use it and the people receiving it. It also has to be <strong>Financially Feasible</strong> (affordable). 💰
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    The technology must be understood and accepted by the community people so well that even non-experts can apply them! It must be cheap, scientifically valid, and available at all times.
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    Here is a classic example: <strong>Oral Rehydration Fluid</strong> (for treating diarrhea) or <strong>Weaning Food</strong> for babies. 🍼
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    These are simple, low-cost technologies that save lives and can be made or used by almost anyone in the village. That is appropriate technology in action!
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    Next, we’ll look at the people who make all this happen...
+                </p>
+            </div>
+
+            <!-- 5. Manpower Development -->
+            <div class="reveal-text">
+                <p>
+                    <span class="text-3xl">👷‍♀️</span> <strong>Manpower Development</strong>.
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    This includes everyone involved in health: the professional doctors and nurses, the auxiliary health personnel, community members, and even the supporting staff. 👥
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    The goal of PHC here is to <strong>mobilize the human potential</strong> of the entire community. We want to make use of all available resources (people!).
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    However, this can only be achieved if individuals and families accept greater responsibility for their own health.
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p>
+                    At this point, it’s important to consider that the requirement for health manpower will vary. It changes based on the different needs of groups in the population and the desired results (outputs) we want to achieve. 📉📈
+                </p>
+            </div>
+
+            <!-- Conclusion & VIP Section -->
+            <div class="reveal-text pt-6">
+                <p>
+                    And that wraps up our exploration of the Principles of Primary Health Care! Understanding these pillars helps us see how a healthy society is built. 🏗️
+                </p>
+            </div>
+
+            <div class="reveal-text">
+                <p class="font-bold text-teal-400">
+                    Before you go...
+                </p>
+            </div>
+
+            <div class="reveal-text pb-12">
+                <p>
+                    Join our VIP if you're yet to, for more study materials and other bonuses (worth #115,000 😲). 
+                    For more details click below 👇
+                </p>
+                
+                <div class="mt-8 flex justify-center">
+                    <a href="https://tinyurl.com/2dbtvx2b" target="_blank" class="vip-btn bg-teal-500 hover:bg-teal-400 text-[#0f0f0f] font-bold text-xl py-4 px-10 rounded-full transition-all transform hover:scale-105 inline-flex items-center gap-2 no-underline">
+                        <span>Click Here</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-6 h-6 animate-bounce">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5L12 21m0 0l-7.5-7.5M12 21V3" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        // Scroll Progress Bar Logic
+        window.onscroll = function() {
+            let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            let scrolled = (winScroll / height) * 100;
+            document.getElementById("progress-bar").style.width = scrolled + "%";
+        };
+
+        // Reveal on Scroll Animation Logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: "0px 0px -50px 0px" // Trigger slightly before element is fully in view
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, observerOptions);
+
+            const hiddenElements = document.querySelectorAll('.reveal-text');
+            hiddenElements.forEach((el) => observer.observe(el));
+        });
+    </script>
+</body>
+              </html>
